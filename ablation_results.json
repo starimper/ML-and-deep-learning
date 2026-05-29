@@ -1,0 +1,32 @@
+[
+  {
+    "cnn_acc": 0.9541,
+    "mlp_acc": 0.9259,
+    "gap": 0.0282,
+    "noise_std": 0.0
+  },
+  {
+    "cnn_acc": 0.9636,
+    "mlp_acc": 0.9277,
+    "gap": 0.0359,
+    "noise_std": 0.08
+  },
+  {
+    "cnn_acc": 0.9645,
+    "mlp_acc": 0.9077,
+    "gap": 0.0568,
+    "noise_std": 0.16
+  },
+  {
+    "cnn_acc": 0.9636,
+    "mlp_acc": 0.8877,
+    "gap": 0.0759,
+    "noise_std": 0.24
+  },
+  {
+    "cnn_acc": 0.9373,
+    "mlp_acc": 0.8514,
+    "gap": 0.0859,
+    "noise_std": 0.32
+  }
+]
